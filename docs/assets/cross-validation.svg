@@ -1,0 +1,494 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1170" viewBox="0 0 1400 1170" role="img" aria-label="Cross-validation for genomic prediction accuracy: random splits and n-fold">
+  <title>Cross-validation for genomic prediction accuracy: random splits and n-fold</title>
+  <rect width="1400" height="1170" fill="#FFFFFF"/>
+  <text x="80" y="66" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="28" font-weight="bold" fill="#26303B" text-anchor="start" xml:space="preserve">Cross-validation for genomic prediction accuracy</text>
+  <text x="80" y="100" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="21" fill="#5B6270" text-anchor="start" xml:space="preserve">cross_validation() (a new random split each round) and n_fold_cross_validation() (k folds)</text>
+  <rect x="50" y="130" width="690" height="830" rx="18" fill="#F4F6F9" stroke="#B9C1CD" stroke-width="2"/>
+  <circle cx="90" cy="168" r="22" fill="#2C4A6E"/>
+  <text x="90" y="177" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">A</text>
+  <text x="126" y="176" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="25" font-weight="bold" fill="#26303B" text-anchor="start" xml:space="preserve">cross_validation()</text>
+  <text x="74" y="218" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="18" fill="#5B6270" text-anchor="start" xml:space="preserve">Each round randomly splits the individuals: train_prop = 0.9</text>
+  <text x="74" y="244" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="18" fill="#5B6270" text-anchor="start" xml:space="preserve">for training, the rest for validation. Rounds are drawn</text>
+  <text x="74" y="270" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="18" fill="#5B6270" text-anchor="start" xml:space="preserve">independently, repeated fold = 30L times.</text>
+  <rect x="66" y="460" width="170" height="256" rx="12" fill="#FFFFFF" stroke="#B9C1CD" stroke-width="2"/>
+  <text x="151.0" y="484" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="15" font-weight="bold" fill="#26303B" text-anchor="middle" xml:space="preserve">Complete dataset</text>
+  <text x="151.0" y="504" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="14" fill="#5B6270" text-anchor="middle" xml:space="preserve">(N individuals)</text>
+  <rect x="82" y="518" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="97.0" y="536.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P1</text>
+  <rect x="118" y="518" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="133.0" y="536.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P2</text>
+  <rect x="154" y="518" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="169.0" y="536.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P3</text>
+  <rect x="190" y="518" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="205.0" y="536.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P4</text>
+  <rect x="82" y="558" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="97.0" y="576.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P5</text>
+  <rect x="118" y="558" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="133.0" y="576.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P6</text>
+  <rect x="154" y="558" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="169.0" y="576.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P7</text>
+  <rect x="190" y="558" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="205.0" y="576.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P8</text>
+  <rect x="82" y="598" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="97.0" y="616.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P9</text>
+  <rect x="118" y="598" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="133.0" y="616.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P10</text>
+  <rect x="154" y="598" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="169.0" y="616.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P11</text>
+  <rect x="190" y="598" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="205.0" y="616.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P12</text>
+  <rect x="82" y="638" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="97.0" y="656.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P13</text>
+  <rect x="118" y="638" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="133.0" y="656.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P14</text>
+  <rect x="154" y="638" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="169.0" y="656.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P15</text>
+  <rect x="190" y="638" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="205.0" y="656.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P16</text>
+  <rect x="82" y="678" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="97.0" y="696.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P17</text>
+  <rect x="118" y="678" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="133.0" y="696.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P18</text>
+  <rect x="154" y="678" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="169.0" y="696.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P19</text>
+  <rect x="190" y="678" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="205.0" y="696.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P20</text>
+  <rect x="282" y="300" width="100" height="30" rx="15" fill="#2C4A6E"/>
+  <text x="332.0" y="321" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">Round 1</text>
+  <rect x="282" y="338" width="322" height="96" rx="10" fill="#FFFFFF" stroke="#B9C1CD" stroke-width="2"/>
+  <text x="292" y="359" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="15" font-weight="bold" fill="#26303B" text-anchor="start" xml:space="preserve">Training set (90%)</text>
+  <rect x="292" y="368" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="307.0" y="386.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P1</text>
+  <rect x="326" y="368" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="341.0" y="386.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P2</text>
+  <rect x="360" y="368" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="375.0" y="386.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P3</text>
+  <rect x="394" y="368" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="409.0" y="386.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P4</text>
+  <rect x="428" y="368" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="443.0" y="386.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P6</text>
+  <rect x="462" y="368" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="477.0" y="386.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P7</text>
+  <rect x="496" y="368" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="511.0" y="386.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P8</text>
+  <rect x="530" y="368" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="545.0" y="386.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P9</text>
+  <rect x="564" y="368" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="579.0" y="386.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P10</text>
+  <rect x="292" y="398" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="307.0" y="416.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P11</text>
+  <rect x="326" y="398" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="341.0" y="416.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P12</text>
+  <rect x="360" y="398" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="375.0" y="416.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P13</text>
+  <rect x="394" y="398" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="409.0" y="416.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P14</text>
+  <rect x="428" y="398" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="443.0" y="416.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P15</text>
+  <rect x="462" y="398" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="477.0" y="416.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P17</text>
+  <rect x="496" y="398" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="511.0" y="416.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P18</text>
+  <rect x="530" y="398" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="545.0" y="416.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P19</text>
+  <rect x="564" y="398" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="579.0" y="416.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P20</text>
+  <rect x="614" y="338" width="108" height="66" rx="10" fill="#E3F4EC" stroke="#1F9E6A" stroke-width="2"/>
+  <text x="624" y="359" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="15" font-weight="bold" fill="#167A51" text-anchor="start" xml:space="preserve">Validation</text>
+  <rect x="624" y="368" width="30" height="26" rx="5" fill="#1F9E6A" stroke="#167A51" stroke-width="1.5"/>
+  <text x="639.0" y="386.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P5</text>
+  <rect x="658" y="368" width="30" height="26" rx="5" fill="#1F9E6A" stroke="#167A51" stroke-width="1.5"/>
+  <text x="673.0" y="386.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P16</text>
+  <path d="M236,588.0 H242 Q252,588.0 252,578.0 V396.0 Q252,386.0 262,386.0 H276" fill="none" stroke="#8A93A0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="267,378.0 276,386.0 267,394.0" fill="none" stroke="#8A93A0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="282" y="464" width="100" height="30" rx="15" fill="#2C4A6E"/>
+  <text x="332.0" y="485" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">Round 2</text>
+  <rect x="282" y="502" width="322" height="96" rx="10" fill="#FFFFFF" stroke="#B9C1CD" stroke-width="2"/>
+  <text x="292" y="523" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="15" font-weight="bold" fill="#26303B" text-anchor="start" xml:space="preserve">Training set (90%)</text>
+  <rect x="292" y="532" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="307.0" y="550.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P1</text>
+  <rect x="326" y="532" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="341.0" y="550.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P2</text>
+  <rect x="360" y="532" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="375.0" y="550.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P3</text>
+  <rect x="394" y="532" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="409.0" y="550.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P4</text>
+  <rect x="428" y="532" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="443.0" y="550.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P5</text>
+  <rect x="462" y="532" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="477.0" y="550.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P6</text>
+  <rect x="496" y="532" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="511.0" y="550.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P7</text>
+  <rect x="530" y="532" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="545.0" y="550.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P9</text>
+  <rect x="564" y="532" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="579.0" y="550.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P10</text>
+  <rect x="292" y="562" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="307.0" y="580.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P11</text>
+  <rect x="326" y="562" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="341.0" y="580.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P12</text>
+  <rect x="360" y="562" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="375.0" y="580.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P13</text>
+  <rect x="394" y="562" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="409.0" y="580.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P14</text>
+  <rect x="428" y="562" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="443.0" y="580.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P15</text>
+  <rect x="462" y="562" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="477.0" y="580.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P16</text>
+  <rect x="496" y="562" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="511.0" y="580.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P17</text>
+  <rect x="530" y="562" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="545.0" y="580.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P18</text>
+  <rect x="564" y="562" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="579.0" y="580.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P20</text>
+  <rect x="614" y="502" width="108" height="66" rx="10" fill="#E3F4EC" stroke="#1F9E6A" stroke-width="2"/>
+  <text x="624" y="523" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="15" font-weight="bold" fill="#167A51" text-anchor="start" xml:space="preserve">Validation</text>
+  <rect x="624" y="532" width="30" height="26" rx="5" fill="#1F9E6A" stroke="#167A51" stroke-width="1.5"/>
+  <text x="639.0" y="550.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P8</text>
+  <rect x="658" y="532" width="30" height="26" rx="5" fill="#1F9E6A" stroke="#167A51" stroke-width="1.5"/>
+  <text x="673.0" y="550.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P19</text>
+  <path d="M236,588.0 H242 Q252,588.0 252,578.0 V560.0 Q252,550.0 262,550.0 H276" fill="none" stroke="#8A93A0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="267,542.0 276,550.0 267,558.0" fill="none" stroke="#8A93A0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="282" y="628" width="100" height="30" rx="15" fill="#2C4A6E"/>
+  <text x="332.0" y="649" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">Round 3</text>
+  <rect x="282" y="666" width="322" height="96" rx="10" fill="#FFFFFF" stroke="#B9C1CD" stroke-width="2"/>
+  <text x="292" y="687" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="15" font-weight="bold" fill="#26303B" text-anchor="start" xml:space="preserve">Training set (90%)</text>
+  <rect x="292" y="696" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="307.0" y="714.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P1</text>
+  <rect x="326" y="696" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="341.0" y="714.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P2</text>
+  <rect x="360" y="696" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="375.0" y="714.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P3</text>
+  <rect x="394" y="696" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="409.0" y="714.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P5</text>
+  <rect x="428" y="696" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="443.0" y="714.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P6</text>
+  <rect x="462" y="696" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="477.0" y="714.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P7</text>
+  <rect x="496" y="696" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="511.0" y="714.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P8</text>
+  <rect x="530" y="696" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="545.0" y="714.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P9</text>
+  <rect x="564" y="696" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="579.0" y="714.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P10</text>
+  <rect x="292" y="726" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="307.0" y="744.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P11</text>
+  <rect x="326" y="726" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="341.0" y="744.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P12</text>
+  <rect x="360" y="726" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="375.0" y="744.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P13</text>
+  <rect x="394" y="726" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="409.0" y="744.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P14</text>
+  <rect x="428" y="726" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="443.0" y="744.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P16</text>
+  <rect x="462" y="726" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="477.0" y="744.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P17</text>
+  <rect x="496" y="726" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="511.0" y="744.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P18</text>
+  <rect x="530" y="726" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="545.0" y="744.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P19</text>
+  <rect x="564" y="726" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#1A2F45" stroke-width="1.5"/>
+  <text x="579.0" y="744.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P20</text>
+  <rect x="614" y="666" width="108" height="66" rx="10" fill="#E3F4EC" stroke="#1F9E6A" stroke-width="2"/>
+  <text x="624" y="687" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="15" font-weight="bold" fill="#167A51" text-anchor="start" xml:space="preserve">Validation</text>
+  <rect x="624" y="696" width="30" height="26" rx="5" fill="#1F9E6A" stroke="#167A51" stroke-width="1.5"/>
+  <text x="639.0" y="714.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P4</text>
+  <rect x="658" y="696" width="30" height="26" rx="5" fill="#1F9E6A" stroke="#167A51" stroke-width="1.5"/>
+  <text x="673.0" y="714.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P15</text>
+  <path d="M236,588.0 H242 Q252,588.0 252,598.0 V704.0 Q252,714.0 262,714.0 H276" fill="none" stroke="#8A93A0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="267,706.0 276,714.0 267,722.0" fill="none" stroke="#8A93A0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="282" y="786" width="380" height="36" rx="18" fill="#2C4A6E"/>
+  <text x="472" y="810" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">… repeat for fold = 30L rounds</text>
+  <text x="74" y="864" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="16" font-style="italic" fill="#5B6270" text-anchor="start" xml:space="preserve">Rounds are independent, so one individual may be validated in</text>
+  <text x="74" y="886" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="16" font-style="italic" fill="#5B6270" text-anchor="start" xml:space="preserve">several rounds or never. Within a round there are no repeats.</text>
+  <rect x="760" y="130" width="590" height="830" rx="18" fill="#F4F6F9" stroke="#B9C1CD" stroke-width="2"/>
+  <circle cx="800" cy="168" r="22" fill="#2C4A6E"/>
+  <text x="800" y="177" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">B</text>
+  <text x="836" y="176" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="25" font-weight="bold" fill="#26303B" text-anchor="start" xml:space="preserve">n_fold_cross_validation()</text>
+  <text x="784" y="218" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="18" fill="#5B6270" text-anchor="start" xml:space="preserve">Shuffle the individuals into nfold = 5L groups. Train on k − 1</text>
+  <text x="784" y="244" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="18" fill="#5B6270" text-anchor="start" xml:space="preserve">folds and validate on the remaining fold, rotating so every</text>
+  <text x="784" y="270" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="18" fill="#5B6270" text-anchor="start" xml:space="preserve">fold is the validation set exactly once.</text>
+  <text x="784" y="306" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="16" font-weight="bold" fill="#26303B" text-anchor="start" xml:space="preserve">Example: 5 folds, each about 20% of the individuals</text>
+  <rect x="784" y="318" width="100" height="30" rx="15" fill="#2C4A6E"/>
+  <text x="834.0" y="339" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">Fold 1</text>
+  <text x="834" y="368" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#2C4A6E" text-anchor="middle" xml:space="preserve">P1 P4 P7 P19</text>
+  <rect x="896" y="318" width="100" height="30" rx="15" fill="#4A90A4"/>
+  <text x="946.0" y="339" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">Fold 2</text>
+  <text x="946" y="368" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#4A90A4" text-anchor="middle" xml:space="preserve">P2 P8 P12 P15</text>
+  <rect x="1008" y="318" width="100" height="30" rx="15" fill="#1F9E6A"/>
+  <text x="1058.0" y="339" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">Fold 3</text>
+  <text x="1058" y="368" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#1F9E6A" text-anchor="middle" xml:space="preserve">P3 P5 P16 P18</text>
+  <rect x="1120" y="318" width="100" height="30" rx="15" fill="#B8741A"/>
+  <text x="1170.0" y="339" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">Fold 4</text>
+  <text x="1170" y="368" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#B8741A" text-anchor="middle" xml:space="preserve">P6 P10 P14 P17</text>
+  <rect x="1232" y="318" width="100" height="30" rx="15" fill="#7E5AA2"/>
+  <text x="1282.0" y="339" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">Fold 5</text>
+  <text x="1282" y="368" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#7E5AA2" text-anchor="middle" xml:space="preserve">P9 P11 P13 P20</text>
+  <rect x="780" y="412" width="82" height="56" rx="12" fill="#2C4A6E"/>
+  <text x="821" y="436" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">Fold 1</text>
+  <text x="821" y="456" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="13" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">(validate)</text>
+  <rect x="874" y="398" width="288" height="96" rx="10" fill="#FFFFFF" stroke="#B9C1CD" stroke-width="2"/>
+  <text x="884" y="419" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="15" font-weight="bold" fill="#26303B" text-anchor="start" xml:space="preserve">Training set (4 folds)</text>
+  <rect x="884" y="428" width="30" height="26" rx="5" fill="#4A90A4" stroke="#4A90A4" stroke-width="1.5"/>
+  <text x="899.0" y="446.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P2</text>
+  <rect x="918" y="428" width="30" height="26" rx="5" fill="#4A90A4" stroke="#4A90A4" stroke-width="1.5"/>
+  <text x="933.0" y="446.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P8</text>
+  <rect x="952" y="428" width="30" height="26" rx="5" fill="#4A90A4" stroke="#4A90A4" stroke-width="1.5"/>
+  <text x="967.0" y="446.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P12</text>
+  <rect x="986" y="428" width="30" height="26" rx="5" fill="#4A90A4" stroke="#4A90A4" stroke-width="1.5"/>
+  <text x="1001.0" y="446.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P15</text>
+  <rect x="1020" y="428" width="30" height="26" rx="5" fill="#1F9E6A" stroke="#1F9E6A" stroke-width="1.5"/>
+  <text x="1035.0" y="446.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P3</text>
+  <rect x="1054" y="428" width="30" height="26" rx="5" fill="#1F9E6A" stroke="#1F9E6A" stroke-width="1.5"/>
+  <text x="1069.0" y="446.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P5</text>
+  <rect x="1088" y="428" width="30" height="26" rx="5" fill="#1F9E6A" stroke="#1F9E6A" stroke-width="1.5"/>
+  <text x="1103.0" y="446.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P16</text>
+  <rect x="1122" y="428" width="30" height="26" rx="5" fill="#1F9E6A" stroke="#1F9E6A" stroke-width="1.5"/>
+  <text x="1137.0" y="446.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P18</text>
+  <rect x="884" y="458" width="30" height="26" rx="5" fill="#B8741A" stroke="#B8741A" stroke-width="1.5"/>
+  <text x="899.0" y="476.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P6</text>
+  <rect x="918" y="458" width="30" height="26" rx="5" fill="#B8741A" stroke="#B8741A" stroke-width="1.5"/>
+  <text x="933.0" y="476.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P10</text>
+  <rect x="952" y="458" width="30" height="26" rx="5" fill="#B8741A" stroke="#B8741A" stroke-width="1.5"/>
+  <text x="967.0" y="476.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P14</text>
+  <rect x="986" y="458" width="30" height="26" rx="5" fill="#B8741A" stroke="#B8741A" stroke-width="1.5"/>
+  <text x="1001.0" y="476.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P17</text>
+  <rect x="1020" y="458" width="30" height="26" rx="5" fill="#7E5AA2" stroke="#7E5AA2" stroke-width="1.5"/>
+  <text x="1035.0" y="476.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P9</text>
+  <rect x="1054" y="458" width="30" height="26" rx="5" fill="#7E5AA2" stroke="#7E5AA2" stroke-width="1.5"/>
+  <text x="1069.0" y="476.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P11</text>
+  <rect x="1088" y="458" width="30" height="26" rx="5" fill="#7E5AA2" stroke="#7E5AA2" stroke-width="1.5"/>
+  <text x="1103.0" y="476.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P13</text>
+  <rect x="1122" y="458" width="30" height="26" rx="5" fill="#7E5AA2" stroke="#7E5AA2" stroke-width="1.5"/>
+  <text x="1137.0" y="476.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P20</text>
+  <line x1="1168" y1="454.0" x2="1202" y2="454.0" stroke="#8A93A0" stroke-width="4" stroke-linecap="round"/>
+  <polyline points="1186,440.0 1202,454.0 1186,468.0" fill="none" stroke="#8A93A0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="1210" y="398" width="108" height="96" rx="10" fill="#FFFFFF" stroke="#B9C1CD" stroke-width="2"/>
+  <text x="1220" y="419" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="15" font-weight="bold" fill="#26303B" text-anchor="start" xml:space="preserve">Validation</text>
+  <rect x="1220" y="428" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#2C4A6E" stroke-width="1.5"/>
+  <text x="1235.0" y="446.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P1</text>
+  <rect x="1254" y="428" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#2C4A6E" stroke-width="1.5"/>
+  <text x="1269.0" y="446.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P4</text>
+  <rect x="1220" y="458" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#2C4A6E" stroke-width="1.5"/>
+  <text x="1235.0" y="476.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P7</text>
+  <rect x="1254" y="458" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#2C4A6E" stroke-width="1.5"/>
+  <text x="1269.0" y="476.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P19</text>
+  <rect x="780" y="522" width="82" height="56" rx="12" fill="#4A90A4"/>
+  <text x="821" y="546" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">Fold 2</text>
+  <text x="821" y="566" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="13" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">(validate)</text>
+  <rect x="874" y="508" width="288" height="96" rx="10" fill="#FFFFFF" stroke="#B9C1CD" stroke-width="2"/>
+  <text x="884" y="529" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="15" font-weight="bold" fill="#26303B" text-anchor="start" xml:space="preserve">Training set (4 folds)</text>
+  <rect x="884" y="538" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#2C4A6E" stroke-width="1.5"/>
+  <text x="899.0" y="556.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P1</text>
+  <rect x="918" y="538" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#2C4A6E" stroke-width="1.5"/>
+  <text x="933.0" y="556.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P4</text>
+  <rect x="952" y="538" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#2C4A6E" stroke-width="1.5"/>
+  <text x="967.0" y="556.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P7</text>
+  <rect x="986" y="538" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#2C4A6E" stroke-width="1.5"/>
+  <text x="1001.0" y="556.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P19</text>
+  <rect x="1020" y="538" width="30" height="26" rx="5" fill="#1F9E6A" stroke="#1F9E6A" stroke-width="1.5"/>
+  <text x="1035.0" y="556.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P3</text>
+  <rect x="1054" y="538" width="30" height="26" rx="5" fill="#1F9E6A" stroke="#1F9E6A" stroke-width="1.5"/>
+  <text x="1069.0" y="556.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P5</text>
+  <rect x="1088" y="538" width="30" height="26" rx="5" fill="#1F9E6A" stroke="#1F9E6A" stroke-width="1.5"/>
+  <text x="1103.0" y="556.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P16</text>
+  <rect x="1122" y="538" width="30" height="26" rx="5" fill="#1F9E6A" stroke="#1F9E6A" stroke-width="1.5"/>
+  <text x="1137.0" y="556.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P18</text>
+  <rect x="884" y="568" width="30" height="26" rx="5" fill="#B8741A" stroke="#B8741A" stroke-width="1.5"/>
+  <text x="899.0" y="586.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P6</text>
+  <rect x="918" y="568" width="30" height="26" rx="5" fill="#B8741A" stroke="#B8741A" stroke-width="1.5"/>
+  <text x="933.0" y="586.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P10</text>
+  <rect x="952" y="568" width="30" height="26" rx="5" fill="#B8741A" stroke="#B8741A" stroke-width="1.5"/>
+  <text x="967.0" y="586.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P14</text>
+  <rect x="986" y="568" width="30" height="26" rx="5" fill="#B8741A" stroke="#B8741A" stroke-width="1.5"/>
+  <text x="1001.0" y="586.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P17</text>
+  <rect x="1020" y="568" width="30" height="26" rx="5" fill="#7E5AA2" stroke="#7E5AA2" stroke-width="1.5"/>
+  <text x="1035.0" y="586.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P9</text>
+  <rect x="1054" y="568" width="30" height="26" rx="5" fill="#7E5AA2" stroke="#7E5AA2" stroke-width="1.5"/>
+  <text x="1069.0" y="586.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P11</text>
+  <rect x="1088" y="568" width="30" height="26" rx="5" fill="#7E5AA2" stroke="#7E5AA2" stroke-width="1.5"/>
+  <text x="1103.0" y="586.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P13</text>
+  <rect x="1122" y="568" width="30" height="26" rx="5" fill="#7E5AA2" stroke="#7E5AA2" stroke-width="1.5"/>
+  <text x="1137.0" y="586.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P20</text>
+  <line x1="1168" y1="564.0" x2="1202" y2="564.0" stroke="#8A93A0" stroke-width="4" stroke-linecap="round"/>
+  <polyline points="1186,550.0 1202,564.0 1186,578.0" fill="none" stroke="#8A93A0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="1210" y="508" width="108" height="96" rx="10" fill="#FFFFFF" stroke="#B9C1CD" stroke-width="2"/>
+  <text x="1220" y="529" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="15" font-weight="bold" fill="#26303B" text-anchor="start" xml:space="preserve">Validation</text>
+  <rect x="1220" y="538" width="30" height="26" rx="5" fill="#4A90A4" stroke="#4A90A4" stroke-width="1.5"/>
+  <text x="1235.0" y="556.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P2</text>
+  <rect x="1254" y="538" width="30" height="26" rx="5" fill="#4A90A4" stroke="#4A90A4" stroke-width="1.5"/>
+  <text x="1269.0" y="556.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P8</text>
+  <rect x="1220" y="568" width="30" height="26" rx="5" fill="#4A90A4" stroke="#4A90A4" stroke-width="1.5"/>
+  <text x="1235.0" y="586.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P12</text>
+  <rect x="1254" y="568" width="30" height="26" rx="5" fill="#4A90A4" stroke="#4A90A4" stroke-width="1.5"/>
+  <text x="1269.0" y="586.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P15</text>
+  <rect x="780" y="632" width="82" height="56" rx="12" fill="#1F9E6A"/>
+  <text x="821" y="656" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">Fold 3</text>
+  <text x="821" y="676" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="13" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">(validate)</text>
+  <rect x="874" y="618" width="288" height="96" rx="10" fill="#FFFFFF" stroke="#B9C1CD" stroke-width="2"/>
+  <text x="884" y="639" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="15" font-weight="bold" fill="#26303B" text-anchor="start" xml:space="preserve">Training set (4 folds)</text>
+  <rect x="884" y="648" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#2C4A6E" stroke-width="1.5"/>
+  <text x="899.0" y="666.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P1</text>
+  <rect x="918" y="648" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#2C4A6E" stroke-width="1.5"/>
+  <text x="933.0" y="666.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P4</text>
+  <rect x="952" y="648" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#2C4A6E" stroke-width="1.5"/>
+  <text x="967.0" y="666.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P7</text>
+  <rect x="986" y="648" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#2C4A6E" stroke-width="1.5"/>
+  <text x="1001.0" y="666.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P19</text>
+  <rect x="1020" y="648" width="30" height="26" rx="5" fill="#4A90A4" stroke="#4A90A4" stroke-width="1.5"/>
+  <text x="1035.0" y="666.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P2</text>
+  <rect x="1054" y="648" width="30" height="26" rx="5" fill="#4A90A4" stroke="#4A90A4" stroke-width="1.5"/>
+  <text x="1069.0" y="666.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P8</text>
+  <rect x="1088" y="648" width="30" height="26" rx="5" fill="#4A90A4" stroke="#4A90A4" stroke-width="1.5"/>
+  <text x="1103.0" y="666.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P12</text>
+  <rect x="1122" y="648" width="30" height="26" rx="5" fill="#4A90A4" stroke="#4A90A4" stroke-width="1.5"/>
+  <text x="1137.0" y="666.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P15</text>
+  <rect x="884" y="678" width="30" height="26" rx="5" fill="#B8741A" stroke="#B8741A" stroke-width="1.5"/>
+  <text x="899.0" y="696.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P6</text>
+  <rect x="918" y="678" width="30" height="26" rx="5" fill="#B8741A" stroke="#B8741A" stroke-width="1.5"/>
+  <text x="933.0" y="696.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P10</text>
+  <rect x="952" y="678" width="30" height="26" rx="5" fill="#B8741A" stroke="#B8741A" stroke-width="1.5"/>
+  <text x="967.0" y="696.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P14</text>
+  <rect x="986" y="678" width="30" height="26" rx="5" fill="#B8741A" stroke="#B8741A" stroke-width="1.5"/>
+  <text x="1001.0" y="696.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P17</text>
+  <rect x="1020" y="678" width="30" height="26" rx="5" fill="#7E5AA2" stroke="#7E5AA2" stroke-width="1.5"/>
+  <text x="1035.0" y="696.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P9</text>
+  <rect x="1054" y="678" width="30" height="26" rx="5" fill="#7E5AA2" stroke="#7E5AA2" stroke-width="1.5"/>
+  <text x="1069.0" y="696.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P11</text>
+  <rect x="1088" y="678" width="30" height="26" rx="5" fill="#7E5AA2" stroke="#7E5AA2" stroke-width="1.5"/>
+  <text x="1103.0" y="696.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P13</text>
+  <rect x="1122" y="678" width="30" height="26" rx="5" fill="#7E5AA2" stroke="#7E5AA2" stroke-width="1.5"/>
+  <text x="1137.0" y="696.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P20</text>
+  <line x1="1168" y1="674.0" x2="1202" y2="674.0" stroke="#8A93A0" stroke-width="4" stroke-linecap="round"/>
+  <polyline points="1186,660.0 1202,674.0 1186,688.0" fill="none" stroke="#8A93A0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="1210" y="618" width="108" height="96" rx="10" fill="#FFFFFF" stroke="#B9C1CD" stroke-width="2"/>
+  <text x="1220" y="639" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="15" font-weight="bold" fill="#26303B" text-anchor="start" xml:space="preserve">Validation</text>
+  <rect x="1220" y="648" width="30" height="26" rx="5" fill="#1F9E6A" stroke="#1F9E6A" stroke-width="1.5"/>
+  <text x="1235.0" y="666.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P3</text>
+  <rect x="1254" y="648" width="30" height="26" rx="5" fill="#1F9E6A" stroke="#1F9E6A" stroke-width="1.5"/>
+  <text x="1269.0" y="666.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P5</text>
+  <rect x="1220" y="678" width="30" height="26" rx="5" fill="#1F9E6A" stroke="#1F9E6A" stroke-width="1.5"/>
+  <text x="1235.0" y="696.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P16</text>
+  <rect x="1254" y="678" width="30" height="26" rx="5" fill="#1F9E6A" stroke="#1F9E6A" stroke-width="1.5"/>
+  <text x="1269.0" y="696.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P18</text>
+  <rect x="780" y="742" width="82" height="56" rx="12" fill="#B8741A"/>
+  <text x="821" y="766" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">Fold 4</text>
+  <text x="821" y="786" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="13" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">(validate)</text>
+  <rect x="874" y="728" width="288" height="96" rx="10" fill="#FFFFFF" stroke="#B9C1CD" stroke-width="2"/>
+  <text x="884" y="749" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="15" font-weight="bold" fill="#26303B" text-anchor="start" xml:space="preserve">Training set (4 folds)</text>
+  <rect x="884" y="758" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#2C4A6E" stroke-width="1.5"/>
+  <text x="899.0" y="776.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P1</text>
+  <rect x="918" y="758" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#2C4A6E" stroke-width="1.5"/>
+  <text x="933.0" y="776.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P4</text>
+  <rect x="952" y="758" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#2C4A6E" stroke-width="1.5"/>
+  <text x="967.0" y="776.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P7</text>
+  <rect x="986" y="758" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#2C4A6E" stroke-width="1.5"/>
+  <text x="1001.0" y="776.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P19</text>
+  <rect x="1020" y="758" width="30" height="26" rx="5" fill="#4A90A4" stroke="#4A90A4" stroke-width="1.5"/>
+  <text x="1035.0" y="776.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P2</text>
+  <rect x="1054" y="758" width="30" height="26" rx="5" fill="#4A90A4" stroke="#4A90A4" stroke-width="1.5"/>
+  <text x="1069.0" y="776.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P8</text>
+  <rect x="1088" y="758" width="30" height="26" rx="5" fill="#4A90A4" stroke="#4A90A4" stroke-width="1.5"/>
+  <text x="1103.0" y="776.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P12</text>
+  <rect x="1122" y="758" width="30" height="26" rx="5" fill="#4A90A4" stroke="#4A90A4" stroke-width="1.5"/>
+  <text x="1137.0" y="776.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P15</text>
+  <rect x="884" y="788" width="30" height="26" rx="5" fill="#1F9E6A" stroke="#1F9E6A" stroke-width="1.5"/>
+  <text x="899.0" y="806.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P3</text>
+  <rect x="918" y="788" width="30" height="26" rx="5" fill="#1F9E6A" stroke="#1F9E6A" stroke-width="1.5"/>
+  <text x="933.0" y="806.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P5</text>
+  <rect x="952" y="788" width="30" height="26" rx="5" fill="#1F9E6A" stroke="#1F9E6A" stroke-width="1.5"/>
+  <text x="967.0" y="806.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P16</text>
+  <rect x="986" y="788" width="30" height="26" rx="5" fill="#1F9E6A" stroke="#1F9E6A" stroke-width="1.5"/>
+  <text x="1001.0" y="806.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P18</text>
+  <rect x="1020" y="788" width="30" height="26" rx="5" fill="#7E5AA2" stroke="#7E5AA2" stroke-width="1.5"/>
+  <text x="1035.0" y="806.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P9</text>
+  <rect x="1054" y="788" width="30" height="26" rx="5" fill="#7E5AA2" stroke="#7E5AA2" stroke-width="1.5"/>
+  <text x="1069.0" y="806.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P11</text>
+  <rect x="1088" y="788" width="30" height="26" rx="5" fill="#7E5AA2" stroke="#7E5AA2" stroke-width="1.5"/>
+  <text x="1103.0" y="806.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P13</text>
+  <rect x="1122" y="788" width="30" height="26" rx="5" fill="#7E5AA2" stroke="#7E5AA2" stroke-width="1.5"/>
+  <text x="1137.0" y="806.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P20</text>
+  <line x1="1168" y1="784.0" x2="1202" y2="784.0" stroke="#8A93A0" stroke-width="4" stroke-linecap="round"/>
+  <polyline points="1186,770.0 1202,784.0 1186,798.0" fill="none" stroke="#8A93A0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="1210" y="728" width="108" height="96" rx="10" fill="#FFFFFF" stroke="#B9C1CD" stroke-width="2"/>
+  <text x="1220" y="749" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="15" font-weight="bold" fill="#26303B" text-anchor="start" xml:space="preserve">Validation</text>
+  <rect x="1220" y="758" width="30" height="26" rx="5" fill="#B8741A" stroke="#B8741A" stroke-width="1.5"/>
+  <text x="1235.0" y="776.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P6</text>
+  <rect x="1254" y="758" width="30" height="26" rx="5" fill="#B8741A" stroke="#B8741A" stroke-width="1.5"/>
+  <text x="1269.0" y="776.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P10</text>
+  <rect x="1220" y="788" width="30" height="26" rx="5" fill="#B8741A" stroke="#B8741A" stroke-width="1.5"/>
+  <text x="1235.0" y="806.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P14</text>
+  <rect x="1254" y="788" width="30" height="26" rx="5" fill="#B8741A" stroke="#B8741A" stroke-width="1.5"/>
+  <text x="1269.0" y="806.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P17</text>
+  <rect x="780" y="852" width="82" height="56" rx="12" fill="#7E5AA2"/>
+  <text x="821" y="876" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">Fold 5</text>
+  <text x="821" y="896" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="13" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">(validate)</text>
+  <rect x="874" y="838" width="288" height="96" rx="10" fill="#FFFFFF" stroke="#B9C1CD" stroke-width="2"/>
+  <text x="884" y="859" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="15" font-weight="bold" fill="#26303B" text-anchor="start" xml:space="preserve">Training set (4 folds)</text>
+  <rect x="884" y="868" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#2C4A6E" stroke-width="1.5"/>
+  <text x="899.0" y="886.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P1</text>
+  <rect x="918" y="868" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#2C4A6E" stroke-width="1.5"/>
+  <text x="933.0" y="886.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P4</text>
+  <rect x="952" y="868" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#2C4A6E" stroke-width="1.5"/>
+  <text x="967.0" y="886.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P7</text>
+  <rect x="986" y="868" width="30" height="26" rx="5" fill="#2C4A6E" stroke="#2C4A6E" stroke-width="1.5"/>
+  <text x="1001.0" y="886.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P19</text>
+  <rect x="1020" y="868" width="30" height="26" rx="5" fill="#4A90A4" stroke="#4A90A4" stroke-width="1.5"/>
+  <text x="1035.0" y="886.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P2</text>
+  <rect x="1054" y="868" width="30" height="26" rx="5" fill="#4A90A4" stroke="#4A90A4" stroke-width="1.5"/>
+  <text x="1069.0" y="886.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P8</text>
+  <rect x="1088" y="868" width="30" height="26" rx="5" fill="#4A90A4" stroke="#4A90A4" stroke-width="1.5"/>
+  <text x="1103.0" y="886.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P12</text>
+  <rect x="1122" y="868" width="30" height="26" rx="5" fill="#4A90A4" stroke="#4A90A4" stroke-width="1.5"/>
+  <text x="1137.0" y="886.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P15</text>
+  <rect x="884" y="898" width="30" height="26" rx="5" fill="#1F9E6A" stroke="#1F9E6A" stroke-width="1.5"/>
+  <text x="899.0" y="916.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P3</text>
+  <rect x="918" y="898" width="30" height="26" rx="5" fill="#1F9E6A" stroke="#1F9E6A" stroke-width="1.5"/>
+  <text x="933.0" y="916.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P5</text>
+  <rect x="952" y="898" width="30" height="26" rx="5" fill="#1F9E6A" stroke="#1F9E6A" stroke-width="1.5"/>
+  <text x="967.0" y="916.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P16</text>
+  <rect x="986" y="898" width="30" height="26" rx="5" fill="#1F9E6A" stroke="#1F9E6A" stroke-width="1.5"/>
+  <text x="1001.0" y="916.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P18</text>
+  <rect x="1020" y="898" width="30" height="26" rx="5" fill="#B8741A" stroke="#B8741A" stroke-width="1.5"/>
+  <text x="1035.0" y="916.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P6</text>
+  <rect x="1054" y="898" width="30" height="26" rx="5" fill="#B8741A" stroke="#B8741A" stroke-width="1.5"/>
+  <text x="1069.0" y="916.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P10</text>
+  <rect x="1088" y="898" width="30" height="26" rx="5" fill="#B8741A" stroke="#B8741A" stroke-width="1.5"/>
+  <text x="1103.0" y="916.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P14</text>
+  <rect x="1122" y="898" width="30" height="26" rx="5" fill="#B8741A" stroke="#B8741A" stroke-width="1.5"/>
+  <text x="1137.0" y="916.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P17</text>
+  <line x1="1168" y1="894.0" x2="1202" y2="894.0" stroke="#8A93A0" stroke-width="4" stroke-linecap="round"/>
+  <polyline points="1186,880.0 1202,894.0 1186,908.0" fill="none" stroke="#8A93A0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="1210" y="838" width="108" height="96" rx="10" fill="#FFFFFF" stroke="#B9C1CD" stroke-width="2"/>
+  <text x="1220" y="859" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="15" font-weight="bold" fill="#26303B" text-anchor="start" xml:space="preserve">Validation</text>
+  <rect x="1220" y="868" width="30" height="26" rx="5" fill="#7E5AA2" stroke="#7E5AA2" stroke-width="1.5"/>
+  <text x="1235.0" y="886.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P9</text>
+  <rect x="1254" y="868" width="30" height="26" rx="5" fill="#7E5AA2" stroke="#7E5AA2" stroke-width="1.5"/>
+  <text x="1269.0" y="886.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P11</text>
+  <rect x="1220" y="898" width="30" height="26" rx="5" fill="#7E5AA2" stroke="#7E5AA2" stroke-width="1.5"/>
+  <text x="1235.0" y="916.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P13</text>
+  <rect x="1254" y="898" width="30" height="26" rx="5" fill="#7E5AA2" stroke="#7E5AA2" stroke-width="1.5"/>
+  <text x="1269.0" y="916.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">P20</text>
+  <rect x="50" y="990" width="1300" height="150" rx="18" fill="#F4F6F9" stroke="#B9C1CD" stroke-width="2"/>
+  <circle cx="138" cy="1040" r="24" fill="#2C4A6E"/>
+  <text x="138" y="1048" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">1</text>
+  <text x="176" y="1036" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="20" font-weight="bold" fill="#26303B" text-anchor="start" xml:space="preserve">Model training</text>
+  <text x="176" y="1062" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="16" fill="#5B6270" text-anchor="start" xml:space="preserve">fit marker effects on the training set</text>
+  <line x1="450" y1="1040" x2="510" y2="1040" stroke="#8A93A0" stroke-width="4" stroke-linecap="round"/>
+  <polyline points="494,1026 510,1040 494,1054" fill="none" stroke="#8A93A0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="558" cy="1040" r="24" fill="#2C4A6E"/>
+  <text x="558" y="1048" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">2</text>
+  <text x="596" y="1036" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="20" font-weight="bold" fill="#26303B" text-anchor="start" xml:space="preserve">Prediction</text>
+  <text x="596" y="1062" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="16" fill="#5B6270" text-anchor="start" xml:space="preserve">GEBV for the validation individuals</text>
+  <line x1="870" y1="1040" x2="930" y2="1040" stroke="#8A93A0" stroke-width="4" stroke-linecap="round"/>
+  <polyline points="914,1026 930,1040 914,1054" fill="none" stroke="#8A93A0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="978" cy="1040" r="24" fill="#1F9E6A"/>
+  <text x="978" y="1048" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">3</text>
+  <text x="1016" y="1036" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="20" font-weight="bold" fill="#26303B" text-anchor="start" xml:space="preserve">Accuracy</text>
+  <text x="1016" y="1062" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="16" fill="#5B6270" text-anchor="start" xml:space="preserve">correlate predicted GEBV with BLUE</text>
+  <path d="M978,1070 V1102 H138 V1074" fill="none" stroke="#4A90A4" stroke-width="3" stroke-linecap="round"/>
+  <polyline points="128,1084 138,1070 148,1084" fill="none" stroke="#4A90A4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="560" y="1090" width="280" height="26" rx="0" fill="#F4F6F9"/>
+  <text x="700" y="1109" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="16" font-weight="bold" fill="#4A90A4" text-anchor="middle" xml:space="preserve">repeat for every round / fold</text>
+  <text x="700" y="1132" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="14" fill="#5B6270" text-anchor="middle" xml:space="preserve">the function prints the mean accuracy and returns every round&#x27;s / fold&#x27;s accuracy</text>
+</svg>
