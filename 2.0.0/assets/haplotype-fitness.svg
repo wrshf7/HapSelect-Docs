@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="720" viewBox="0 0 1400 720" role="img" aria-label="Haplotype fitness: the best pair of haplotypes from different founders at each block, summed">
+  <title>Haplotype fitness: the best pair of haplotypes from different founders at each block, summed</title>
+  <rect width="1400" height="720" fill="#FFFFFF"/>
+  <text x="80" y="66" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="28" font-weight="bold" fill="#26303B" text-anchor="start" xml:space="preserve">Haplotype fitness — the best haplotype pair at each block, summed</text>
+  <text x="80" y="100" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="21" fill="#5B6270" text-anchor="start" xml:space="preserve">strategy = &quot;OHS&quot;: genotype value = sum of two haplotypes, which must come from different founders</text>
+  <rect x="340" y="140" width="210" height="328" rx="16" fill="#F4F6F9" stroke="#B9C1CD" stroke-width="2"/>
+  <path d="M340,188 V156 a16,16 0 0 1 16,-16 H534 a16,16 0 0 1 16,16 V188 Z" fill="#2C4A6E"/>
+  <text x="445.0" y="173" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">Block 1</text>
+  <rect x="352" y="200" width="186" height="36" rx="10" fill="#1F9E6A"/>
+  <text x="380" y="226.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="23" font-weight="bold" fill="#FFFFFF" text-anchor="start" xml:space="preserve">A1</text>
+  <text x="510" y="226.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="23" font-weight="bold" fill="#FFFFFF" text-anchor="end" xml:space="preserve">6</text>
+  <text x="380" y="270.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="23" font-weight="bold" fill="#26303B" text-anchor="start" xml:space="preserve">A2</text>
+  <text x="510" y="270.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="23" fill="#26303B" text-anchor="end" xml:space="preserve">5</text>
+  <line x1="358" y1="284" x2="532" y2="284" stroke="#DBE2EA" stroke-width="2" stroke-linecap="round"/>
+  <rect x="352" y="288" width="186" height="36" rx="10" fill="#1F9E6A"/>
+  <text x="380" y="314.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="23" font-weight="bold" fill="#FFFFFF" text-anchor="start" xml:space="preserve">B1</text>
+  <text x="510" y="314.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="23" font-weight="bold" fill="#FFFFFF" text-anchor="end" xml:space="preserve">3</text>
+  <text x="380" y="358.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="23" font-weight="bold" fill="#26303B" text-anchor="start" xml:space="preserve">B2</text>
+  <text x="510" y="358.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="23" fill="#26303B" text-anchor="end" xml:space="preserve">2</text>
+  <line x1="358" y1="372" x2="532" y2="372" stroke="#DBE2EA" stroke-width="2" stroke-linecap="round"/>
+  <text x="380" y="402.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="23" font-weight="bold" fill="#26303B" text-anchor="start" xml:space="preserve">C1</text>
+  <text x="510" y="402.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="23" fill="#26303B" text-anchor="end" xml:space="preserve">1</text>
+  <text x="380" y="446.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="23" font-weight="bold" fill="#26303B" text-anchor="start" xml:space="preserve">C2</text>
+  <text x="510" y="446.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="23" fill="#26303B" text-anchor="end" xml:space="preserve">0</text>
+  <rect x="610" y="140" width="210" height="328" rx="16" fill="#F4F6F9" stroke="#B9C1CD" stroke-width="2"/>
+  <path d="M610,188 V156 a16,16 0 0 1 16,-16 H804 a16,16 0 0 1 16,16 V188 Z" fill="#2C4A6E"/>
+  <text x="715.0" y="173" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">Block 2</text>
+  <rect x="622" y="200" width="186" height="36" rx="10" fill="#1F9E6A"/>
+  <text x="650" y="226.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="23" font-weight="bold" fill="#FFFFFF" text-anchor="start" xml:space="preserve">A1</text>
+  <text x="780" y="226.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="23" font-weight="bold" fill="#FFFFFF" text-anchor="end" xml:space="preserve">3</text>
+  <text x="650" y="270.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="23" font-weight="bold" fill="#26303B" text-anchor="start" xml:space="preserve">A2</text>
+  <text x="780" y="270.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="23" fill="#26303B" text-anchor="end" xml:space="preserve">1</text>
+  <line x1="628" y1="284" x2="802" y2="284" stroke="#DBE2EA" stroke-width="2" stroke-linecap="round"/>
+  <rect x="622" y="288" width="186" height="36" rx="10" fill="#1F9E6A"/>
+  <text x="650" y="314.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="23" font-weight="bold" fill="#FFFFFF" text-anchor="start" xml:space="preserve">B1</text>
+  <text x="780" y="314.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="23" font-weight="bold" fill="#FFFFFF" text-anchor="end" xml:space="preserve">5</text>
+  <text x="650" y="358.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="23" font-weight="bold" fill="#26303B" text-anchor="start" xml:space="preserve">B2</text>
+  <text x="780" y="358.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="23" fill="#26303B" text-anchor="end" xml:space="preserve">4</text>
+  <line x1="628" y1="372" x2="802" y2="372" stroke="#DBE2EA" stroke-width="2" stroke-linecap="round"/>
+  <text x="650" y="402.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="23" font-weight="bold" fill="#26303B" text-anchor="start" xml:space="preserve">C1</text>
+  <text x="780" y="402.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="23" fill="#26303B" text-anchor="end" xml:space="preserve">2</text>
+  <text x="650" y="446.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="23" font-weight="bold" fill="#26303B" text-anchor="start" xml:space="preserve">C2</text>
+  <text x="780" y="446.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="23" fill="#26303B" text-anchor="end" xml:space="preserve">0</text>
+  <rect x="880" y="140" width="210" height="328" rx="16" fill="#F4F6F9" stroke="#B9C1CD" stroke-width="2"/>
+  <path d="M880,188 V156 a16,16 0 0 1 16,-16 H1074 a16,16 0 0 1 16,16 V188 Z" fill="#2C4A6E"/>
+  <text x="985.0" y="173" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">Block 3</text>
+  <rect x="892" y="200" width="186" height="36" rx="10" fill="#1F9E6A"/>
+  <text x="920" y="226.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="23" font-weight="bold" fill="#FFFFFF" text-anchor="start" xml:space="preserve">A1</text>
+  <text x="1050" y="226.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="23" font-weight="bold" fill="#FFFFFF" text-anchor="end" xml:space="preserve">3</text>
+  <text x="920" y="270.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="23" font-weight="bold" fill="#26303B" text-anchor="start" xml:space="preserve">A2</text>
+  <text x="1050" y="270.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="23" fill="#26303B" text-anchor="end" xml:space="preserve">2</text>
+  <line x1="898" y1="284" x2="1072" y2="284" stroke="#DBE2EA" stroke-width="2" stroke-linecap="round"/>
+  <text x="920" y="314.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="23" font-weight="bold" fill="#26303B" text-anchor="start" xml:space="preserve">B1</text>
+  <text x="1050" y="314.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="23" fill="#26303B" text-anchor="end" xml:space="preserve">1</text>
+  <text x="920" y="358.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="23" font-weight="bold" fill="#26303B" text-anchor="start" xml:space="preserve">B2</text>
+  <text x="1050" y="358.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="23" fill="#26303B" text-anchor="end" xml:space="preserve">0</text>
+  <line x1="898" y1="372" x2="1072" y2="372" stroke="#DBE2EA" stroke-width="2" stroke-linecap="round"/>
+  <rect x="892" y="376" width="186" height="36" rx="10" fill="#1F9E6A"/>
+  <text x="920" y="402.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="23" font-weight="bold" fill="#FFFFFF" text-anchor="start" xml:space="preserve">C1</text>
+  <text x="1050" y="402.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="23" font-weight="bold" fill="#FFFFFF" text-anchor="end" xml:space="preserve">4</text>
+  <text x="920" y="446.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="23" font-weight="bold" fill="#26303B" text-anchor="start" xml:space="preserve">C2</text>
+  <text x="1050" y="446.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="23" fill="#26303B" text-anchor="end" xml:space="preserve">4</text>
+  <text x="80" y="300.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="26" font-weight="bold" fill="#26303B" text-anchor="start" xml:space="preserve">haplotypes</text>
+  <text x="80" y="330.0" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="20" fill="#5B6270" text-anchor="start" xml:space="preserve">2 per founder, per block</text>
+  <line x1="445.0" y1="478" x2="445.0" y2="528" stroke="#8A93A0" stroke-width="4" stroke-linecap="round"/>
+  <polyline points="433.0,515 445.0,528 457.0,515" fill="none" stroke="#8A93A0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="715.0" y1="478" x2="715.0" y2="528" stroke="#8A93A0" stroke-width="4" stroke-linecap="round"/>
+  <polyline points="703.0,515 715.0,528 727.0,515" fill="none" stroke="#8A93A0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="985.0" y1="478" x2="985.0" y2="528" stroke="#8A93A0" stroke-width="4" stroke-linecap="round"/>
+  <polyline points="973.0,515 985.0,528 997.0,515" fill="none" stroke="#8A93A0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="80" y="580" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="26" font-weight="bold" fill="#26303B" text-anchor="start" xml:space="preserve">best pair</text>
+  <text x="80" y="610" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="20" fill="#5B6270" text-anchor="start" xml:space="preserve">sum of two haplotypes</text>
+  <rect x="360.0" y="538" width="170" height="92" rx="18" fill="#3D6491"/>
+  <text x="445.0" y="584.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="32" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">9</text>
+  <text x="445.0" y="613.44" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="18" fill="#E8EEF6" text-anchor="middle" xml:space="preserve">A1+B1</text>
+  <text x="580.0" y="595.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="40" font-weight="bold" fill="#4A90A4" text-anchor="middle" xml:space="preserve">+</text>
+  <rect x="630.0" y="538" width="170" height="92" rx="18" fill="#3D6491"/>
+  <text x="715.0" y="584.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="32" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">8</text>
+  <text x="715.0" y="613.44" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="18" fill="#E8EEF6" text-anchor="middle" xml:space="preserve">B1+A1</text>
+  <text x="850.0" y="595.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="40" font-weight="bold" fill="#4A90A4" text-anchor="middle" xml:space="preserve">+</text>
+  <rect x="900.0" y="538" width="170" height="92" rx="18" fill="#3D6491"/>
+  <text x="985.0" y="584.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="32" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">7</text>
+  <text x="985.0" y="613.44" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="18" fill="#E8EEF6" text-anchor="middle" xml:space="preserve">C1+A1</text>
+  <text x="1135" y="595.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="40" font-weight="bold" fill="#4A90A4" text-anchor="middle" xml:space="preserve">=</text>
+  <rect x="1170" y="532" width="190" height="104" rx="20" fill="#2C4A6E"/>
+  <text x="1265" y="564" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="17" font-weight="bold" fill="#E8EEF6" text-anchor="middle" xml:space="preserve">FITNESS</text>
+  <text x="1265" y="610" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="38" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">24</text>
+</svg>

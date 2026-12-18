@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="790" viewBox="0 0 1400 790" role="img" aria-label="The HapSelect genetic algorithm: score founder sets, keep the fittest, then crossover and mutate">
+  <title>The HapSelect genetic algorithm: score founder sets, keep the fittest, then crossover and mutate</title>
+  <rect width="1400" height="790" fill="#FFFFFF"/>
+  <text x="80" y="66" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="28" font-weight="bold" fill="#26303B" text-anchor="start" xml:space="preserve">Genetic algorithm — searching for the best founder set</text>
+  <text x="80" y="100" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="21" fill="#5B6270" text-anchor="start" xml:space="preserve">each candidate is a set of n_founders individuals (4 here) drawn from the whole population</text>
+  <text x="80" y="206" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="26" font-weight="bold" fill="#26303B" text-anchor="start" xml:space="preserve">population</text>
+  <text x="80" y="236" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="20" fill="#5B6270" text-anchor="start" xml:space="preserve">popSize candidate sets</text>
+  <rect x="316" y="146" width="276" height="88" rx="16" fill="#F4F6F9" stroke="#B9C1CD" stroke-width="2"/>
+  <rect x="330" y="160" width="56" height="60" rx="14" fill="#2C4A6E" stroke="#1A2F45" stroke-width="2"/>
+  <text x="358.0" y="198.64" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">3</text>
+  <rect x="394" y="160" width="56" height="60" rx="14" fill="#2C4A6E" stroke="#1A2F45" stroke-width="2"/>
+  <text x="422.0" y="198.64" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">7</text>
+  <rect x="458" y="160" width="56" height="60" rx="14" fill="#2C4A6E" stroke="#1A2F45" stroke-width="2"/>
+  <text x="486.0" y="198.64" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">9</text>
+  <rect x="522" y="160" width="56" height="60" rx="14" fill="#2C4A6E" stroke="#1A2F45" stroke-width="2"/>
+  <text x="550.0" y="198.64" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">12</text>
+  <text x="454.0" y="268" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="21" fill="#5B6270" text-anchor="middle" xml:space="preserve">fitness 19.0</text>
+  <rect x="620" y="146" width="276" height="88" rx="16" fill="#F4F6F9" stroke="#B9C1CD" stroke-width="2"/>
+  <rect x="634" y="160" width="56" height="60" rx="14" fill="#2C4A6E" stroke="#1A2F45" stroke-width="2"/>
+  <text x="662.0" y="198.64" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">2</text>
+  <rect x="698" y="160" width="56" height="60" rx="14" fill="#2C4A6E" stroke="#1A2F45" stroke-width="2"/>
+  <text x="726.0" y="198.64" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">7</text>
+  <rect x="762" y="160" width="56" height="60" rx="14" fill="#2C4A6E" stroke="#1A2F45" stroke-width="2"/>
+  <text x="790.0" y="198.64" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">8</text>
+  <rect x="826" y="160" width="56" height="60" rx="14" fill="#2C4A6E" stroke="#1A2F45" stroke-width="2"/>
+  <text x="854.0" y="198.64" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">11</text>
+  <text x="758.0" y="268" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="21" font-weight="bold" fill="#1F9E6A" text-anchor="middle" xml:space="preserve">fitness 21.5</text>
+  <rect x="924" y="146" width="276" height="88" rx="16" fill="#F4F6F9" stroke="#B9C1CD" stroke-width="2"/>
+  <rect x="938" y="160" width="56" height="60" rx="14" fill="#2C4A6E" stroke="#1A2F45" stroke-width="2"/>
+  <text x="966.0" y="198.64" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">1</text>
+  <rect x="1002" y="160" width="56" height="60" rx="14" fill="#2C4A6E" stroke="#1A2F45" stroke-width="2"/>
+  <text x="1030.0" y="198.64" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">4</text>
+  <rect x="1066" y="160" width="56" height="60" rx="14" fill="#2C4A6E" stroke="#1A2F45" stroke-width="2"/>
+  <text x="1094.0" y="198.64" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">6</text>
+  <rect x="1130" y="160" width="56" height="60" rx="14" fill="#2C4A6E" stroke="#1A2F45" stroke-width="2"/>
+  <text x="1158.0" y="198.64" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">10</text>
+  <text x="1062.0" y="268" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="21" fill="#5B6270" text-anchor="middle" xml:space="preserve">fitness 17.5</text>
+  <text x="1208" y="200.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="30" font-weight="bold" fill="#5B6270" text-anchor="start" xml:space="preserve">…</text>
+  <text x="758.0" y="298" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="19" font-style="italic" fill="#5B6270" text-anchor="middle" xml:space="preserve">fitter sets are more likely to be chosen as parents; the best is carried over unchanged</text>
+  <text x="80" y="398" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="26" font-weight="bold" fill="#26303B" text-anchor="start" xml:space="preserve">crossover</text>
+  <text x="80" y="428" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="20" fill="#5B6270" text-anchor="start" xml:space="preserve">pcrossover</text>
+  <rect x="330" y="370" width="56" height="60" rx="14" fill="#4A90A4" stroke="#3A7487" stroke-width="2"/>
+  <text x="358.0" y="408.64" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">3</text>
+  <rect x="394" y="370" width="56" height="60" rx="14" fill="#2C4A6E" stroke="#1A2F45" stroke-width="2"/>
+  <text x="422.0" y="408.64" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">7</text>
+  <rect x="458" y="370" width="56" height="60" rx="14" fill="#4A90A4" stroke="#3A7487" stroke-width="2"/>
+  <text x="486.0" y="408.64" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">9</text>
+  <rect x="522" y="370" width="56" height="60" rx="14" fill="#2C4A6E" stroke="#1A2F45" stroke-width="2"/>
+  <text x="550.0" y="408.64" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">12</text>
+  <text x="454.0" y="460" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="19" fill="#5B6270" text-anchor="middle" xml:space="preserve">set 1: keep half</text>
+  <text x="610" y="413.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="40" font-weight="bold" fill="#4A90A4" text-anchor="middle" xml:space="preserve">+</text>
+  <rect x="642" y="370" width="56" height="60" rx="14" fill="#4A90A4" stroke="#3A7487" stroke-width="2"/>
+  <text x="670.0" y="408.64" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">2</text>
+  <rect x="706" y="370" width="56" height="60" rx="14" fill="#4A90A4" stroke="#3A7487" stroke-width="2"/>
+  <text x="734.0" y="408.64" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">7</text>
+  <rect x="770" y="370" width="56" height="60" rx="14" fill="#4A90A4" stroke="#3A7487" stroke-width="2"/>
+  <text x="798.0" y="408.64" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">8</text>
+  <rect x="834" y="370" width="56" height="60" rx="14" fill="#4A90A4" stroke="#3A7487" stroke-width="2"/>
+  <text x="862.0" y="408.64" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">11</text>
+  <text x="766.0" y="460" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="19" fill="#5B6270" text-anchor="middle" xml:space="preserve">set 2: all</text>
+  <line x1="912" y1="400.0" x2="972" y2="400.0" stroke="#8A93A0" stroke-width="4" stroke-linecap="round"/>
+  <polyline points="956,386.0 972,400.0 956,414.0" fill="none" stroke="#8A93A0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="990" y="370" width="56" height="60" rx="14" fill="#2C4A6E" stroke="#1A2F45" stroke-width="2"/>
+  <text x="1018.0" y="408.64" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">3</text>
+  <rect x="1054" y="370" width="56" height="60" rx="14" fill="#2C4A6E" stroke="#1A2F45" stroke-width="2"/>
+  <text x="1082.0" y="408.64" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">2</text>
+  <rect x="1118" y="370" width="56" height="60" rx="14" fill="#2C4A6E" stroke="#1A2F45" stroke-width="2"/>
+  <text x="1146.0" y="408.64" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">8</text>
+  <rect x="1182" y="370" width="56" height="60" rx="14" fill="#2C4A6E" stroke="#1A2F45" stroke-width="2"/>
+  <text x="1210.0" y="408.64" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">11</text>
+  <text x="1114.0" y="460" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="19" fill="#5B6270" text-anchor="middle" xml:space="preserve">drop duplicates, sample to 4</text>
+  <text x="80" y="558" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="26" font-weight="bold" fill="#26303B" text-anchor="start" xml:space="preserve">mutation</text>
+  <text x="80" y="588" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="20" fill="#5B6270" text-anchor="start" xml:space="preserve">pmutation</text>
+  <rect x="330" y="530" width="56" height="60" rx="14" fill="#2C4A6E" stroke="#1A2F45" stroke-width="2"/>
+  <text x="358.0" y="568.64" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">3</text>
+  <rect x="394" y="530" width="56" height="60" rx="14" fill="#FFFFFF" stroke="#D6404A" stroke-width="2" stroke-dasharray="7 6"/>
+  <text x="422.0" y="568.64" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">2</text>
+  <text x="422.0" y="569.0" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="24" font-weight="bold" fill="#D6404A" text-anchor="middle" xml:space="preserve">2</text>
+  <rect x="458" y="530" width="56" height="60" rx="14" fill="#2C4A6E" stroke="#1A2F45" stroke-width="2"/>
+  <text x="486.0" y="568.64" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">8</text>
+  <rect x="522" y="530" width="56" height="60" rx="14" fill="#2C4A6E" stroke="#1A2F45" stroke-width="2"/>
+  <text x="550.0" y="568.64" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">11</text>
+  <text x="454.0" y="620" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="19" fill="#5B6270" text-anchor="middle" xml:space="preserve">pick one founder at random</text>
+  <line x1="600" y1="560.0" x2="660" y2="560.0" stroke="#8A93A0" stroke-width="4" stroke-linecap="round"/>
+  <polyline points="644,546.0 660,560.0 644,574.0" fill="none" stroke="#8A93A0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="678" y="530" width="56" height="60" rx="14" fill="#2C4A6E" stroke="#1A2F45" stroke-width="2"/>
+  <text x="706.0" y="568.64" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">3</text>
+  <rect x="742" y="530" width="56" height="60" rx="14" fill="#1F9E6A" stroke="#167A51" stroke-width="2"/>
+  <text x="770.0" y="568.64" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">5</text>
+  <rect x="806" y="530" width="56" height="60" rx="14" fill="#2C4A6E" stroke="#1A2F45" stroke-width="2"/>
+  <text x="834.0" y="568.64" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">8</text>
+  <rect x="870" y="530" width="56" height="60" rx="14" fill="#2C4A6E" stroke="#1A2F45" stroke-width="2"/>
+  <text x="898.0" y="568.64" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">11</text>
+  <text x="802.0" y="620" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="19" fill="#5B6270" text-anchor="middle" xml:space="preserve">swap in an unused individual</text>
+  <text x="80" y="716" font-family="&#x27;DejaVu Sans Mono&#x27;, Consolas, Menlo, monospace" font-size="26" font-weight="bold" fill="#26303B" text-anchor="start" xml:space="preserve">repeat</text>
+  <text x="80" y="746" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="20" fill="#5B6270" text-anchor="start" xml:space="preserve">next generation</text>
+  <text x="330" y="718" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="21" fill="#26303B" text-anchor="start" xml:space="preserve">the new sets form the next population and are scored again</text>
+  <text x="330" y="750" font-family="&#x27;DejaVu Sans&#x27;, Verdana, &#x27;Segoe UI&#x27;, sans-serif" font-size="19" font-style="italic" fill="#5B6270" text-anchor="start" xml:space="preserve">stops after maxiter generations, or after run generations without improvement</text>
+  <path d="M1180,710 H1314 a16,16 0 0 0 16,-16 V206.0 a16,16 0 0 0 -16,-16 H1256" fill="none" stroke="#8A93A0" stroke-width="4" stroke-linecap="round"/>
+  <polyline points="1272,176.0 1256,190.0 1272,204.0" fill="none" stroke="#8A93A0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

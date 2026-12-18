@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../../assets/favicon.svg">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
@@ -55,7 +55,7 @@
     
       <link rel="stylesheet" href="../../assets/custom.css">
     
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -1216,7 +1216,7 @@
 <p><code>compute_prediction_accuracy()</code> returns the correlation as a 1 × 1 matrix. Use <code>BLUE</code> for a set of individuals not used to fit the model to estimate prediction accuracy on new individuals.</p>
 <hr />
 <h2 id="prediction-accuracy-with-bootstrapping-and-cross-validation-methods">Prediction Accuracy with Bootstrapping and Cross-Validation Methods<a class="headerlink" href="#prediction-accuracy-with-bootstrapping-and-cross-validation-methods" title="Permanent link">&para;</a></h2>
-<p><img alt="HapSelect prediction accuracy" src="../../assets/Prediction_accuracy.png" /></p>
+<p><img alt="How the two cross-validation functions split individuals" src="../../assets/cross-validation.svg" /></p>
 <h3 id="n_fold_cross_validation"><code>n_fold_cross_validation()</code><a class="headerlink" href="#n_fold_cross_validation" title="Permanent link">&para;</a></h3>
 <p>This function performs the marker effects calculation, but is utilised to evaluate model performance.</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="n">CV</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="nf">n_fold_cross_validation</span><span class="p">(</span>
@@ -1314,7 +1314,7 @@
       <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.sections", "navigation.top", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"provider": "mike"}}</script>
     
     
-      <script src="../../assets/javascripts/bundle.c21346df.min.js"></script>
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
         <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
       

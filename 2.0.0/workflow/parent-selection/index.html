@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../../assets/favicon.svg">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
@@ -55,7 +55,7 @@
     
       <link rel="stylesheet" href="../../assets/custom.css">
     
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -1266,7 +1266,7 @@
 <li>the best achievable offspring configuration across blocks that meet optimisation constraints (e.g., limited starting founders from a large population)</li>
 </ul>
 <p>rather than simply selecting the individuals with the highest total GEBV (truncation selection, TS).</p>
-<p><img alt="HapSelect GA overview" src="../../assets/genetic_algorithm.png" /></p>
+<p><img alt="Genetic algorithm: score founder sets, then crossover and mutation" src="../../assets/genetic-algorithm.svg" /></p>
 <hr />
 <h2 id="the-fitness-function">The Fitness Function<a class="headerlink" href="#the-fitness-function" title="Permanent link">&para;</a></h2>
 <h3 id="localgebv">localGEBV<a class="headerlink" href="#localgebv" title="Permanent link">&para;</a></h3>
@@ -1298,7 +1298,7 @@ where:</p>
 </tbody>
 </table>
 <p>For each block, the GA identifies the founder pair with the highest expected offspring breeding value (EBV) and sums these optimal values across all blocks.</p>
-<p><img alt="HapSelect localGEBV fitness function" src="../../assets/localGEBV_fitness.png" /></p>
+<p><img alt="localGEBV fitness: best mid-parent cross per block, summed" src="../../assets/localgebv-fitness.svg" /></p>
 <h3 id="selfing-vs-no-selfing-at-a-block">Selfing vs no-selfing at a block<a class="headerlink" href="#selfing-vs-no-selfing-at-a-block" title="Permanent link">&para;</a></h3>
 <p>At a single block the GA keeps the best cross among the selected founders, where a cross's progeny value is the <strong>mid-parent average</strong> of the two parents' localGEBV. With <code>strategy = "no_selfing"</code> the two parents must be distinct; with <code>strategy = "selfing"</code> a founder may be crossed with itself, which lets a block lock in its single best founder rather than averaging two individuals. Selfing therefore never lowers a block's value, but constrains diversity.</p>
 <p><img alt="Selfing vs no-selfing at a block" src="../../assets/localgebv-cross.png" /></p>
@@ -1331,7 +1331,7 @@ where:</p>
 </tbody>
 </table>
 <h4 id="haplotype-selection-strategies">Haplotype Selection Strategies<a class="headerlink" href="#haplotype-selection-strategies" title="Permanent link">&para;</a></h4>
-<p><img alt="HapSelect haplotype fitness function" src="../../assets/haplotype_fitness.png" /></p>
+<p><img alt="Haplotype fitness: best haplotype pair per block, summed" src="../../assets/haplotype-fitness.svg" /></p>
 <p>The localGEBV fitness above scores each founder by its diploid value at a block. HapSelect can instead work at the <strong>haplotype</strong> level: each founder contributes its two phased chromosomes, and a genotype's value at a block is the <strong>sum</strong> of the two chosen haplotype effects. Three strategies control which haplotype pairings are allowed at each block:</p>
 <div class="admonition tip">
 <p class="admonition-title">Tip</p>
@@ -1906,7 +1906,7 @@ where:</p>
       <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.sections", "navigation.top", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"provider": "mike"}}</script>
     
     
-      <script src="../../assets/javascripts/bundle.c21346df.min.js"></script>
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
         <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
       
