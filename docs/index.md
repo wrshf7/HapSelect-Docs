@@ -65,4 +65,14 @@ install.packages("HapSelect", type = "source", repos = NULL)
 
 ## Authors
 
-Will Shaffer, Zane Carter, Victor Papin — The University of Queensland
+> **Will Shaffer** \
+> *Scientific & Project Lead* \
+> *Senior Developer* \
+> w.shaffer@uq.edu.au \
+> The University of Queensland
+
+
+> **Zane Carter** \
+> *Lead Developer & Maintainer* \
+> z.carter@uq.edu.au \
+> The University of Queensland
