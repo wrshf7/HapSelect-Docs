@@ -35,7 +35,7 @@ Variance is compute in the same fashion. However, because there are LN (LN = 2N 
 
 ## Formulas Visualised
 
-![HapSelect localGEBV and haplotype effects](../assets/localGEBV_Haplotype_effects.png)
+![localGEBV and haplotype effects for one founder at one block](../assets/localgebv-haplotype-effects.svg)
 
 ## `compute_local_GEBV()` and `compute_haplotype_effects()` functions
 

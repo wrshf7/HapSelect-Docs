@@ -142,7 +142,7 @@ accuracy <- compute_prediction_accuracy(
 
 ## Prediction Accuracy with Bootstrapping and Cross-Validation Methods
 
-![HapSelect prediction accuracy](../assets/Prediction_accuracy.png)
+![How the two cross-validation functions split individuals](../assets/cross-validation.svg)
 
 ### `n_fold_cross_validation()`
 This function performs the marker effects calculation, but is utilised to evaluate model performance.
